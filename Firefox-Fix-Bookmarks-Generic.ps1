@@ -17,7 +17,7 @@
 #  2025-11-17  C.Taylor    Created
 #  ================================================================
 # INSTRUCTIONS
-#  Before running this script, edit line 37 so that it is specific 
+#  Before running this script, edit line 40 so that it is specific 
 #  to your Firefox instance
 ###################################################################
 
@@ -91,3 +91,4 @@ if ($result -eq [System.Windows.Forms.DialogResult]::OK) {
     Write-Output "Script canceled by user."
     exit
 }
+
