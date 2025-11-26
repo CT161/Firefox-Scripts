@@ -14,12 +14,17 @@
 # REVISION HISTORY
 #  DATE        EDITOR      DESCRIPTION
 #  ================================================================
-#  2025-11-17  C.Taylor    Created
+#  2025-11-25  C.Taylor    - Added shebang line and comment
+#                          - Improved script instructions
+#  2025-11-17  C.Taylor    - Created
 #  ================================================================
 # INSTRUCTIONS
-#  Before running this script, edit line 40 so that it is specific 
-#  to your Firefox instance
+#  Before running this script, edit the "Set-Location -Path" line 
+#  so that it is specific to the problematic Firefox profile
 ###################################################################
+
+# Uncomment if you want to run on Linux/macOS with PowerShell Core
+#!/usr/bin/env pwsh
 
 # Import the necessary assembly for Windows Forms
 Add-Type -AssemblyName System.Windows.Forms
@@ -91,4 +96,5 @@ if ($result -eq [System.Windows.Forms.DialogResult]::OK) {
     Write-Output "Script canceled by user."
     exit
 }
+
 
